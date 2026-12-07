@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moonlight Cup — a tiny soccer game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1f14; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { width: min(960px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; background: #2f8f4e; }
+  #hint { color: #cfe8d4; font: 13px/1.5 system-ui, sans-serif; text-align: center; padding: 6px 10px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+  <div id="hint">Move: WASD / Arrow keys &nbsp;·&nbsp; Shoot: Space (or click where to shoot) &nbsp;·&nbsp; M: mute &nbsp;·&nbsp; R: play again &nbsp;·&nbsp; First to 3 goals, or most goals after 90 seconds, wins.</div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
